@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAY - Front End Developer Resume</title>
+    
+    <!-- Embedded CSS for a clean, modern, two-column layout -->
+    <style>
+        :root {
+            --primary-color: #0077B6; /* Professional Blue */
+            --secondary-color: #333333; /* Dark Grey Text */
+            --light-bg: #f5f5f5;
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --section-title-bg: #e0f2f7;
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+            display: flex;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+            background-color: white;
+        }
+
+        /* --- Left Sidebar (Contact & Skills) --- */
+        .sidebar {
+            flex: 1; /* Takes 30% of the space */
+            max-width: 300px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 30px 25px;
+        }
+
+        .sidebar h2 {
+            color: #ffffff;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+            padding-bottom: 5px;
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+
+        .contact-list, .skills-list {
+            list-style: none;
+            padding: 0;
+            font-size: 0.9em;
+        }
+
+        .contact-list li {
+            margin-bottom: 10px;
+        }
+
+        .contact-list a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-list a:hover {
+            text-decoration: underline;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #0096C7; /* Slightly lighter blue */
+            color: white;
+            padding: 5px 10px;
+            margin: 5px 5px 0 0;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+
+        /* --- Main Content Area (Summary, Education, Experience) --- */
+        .main-content {
+            flex: 2.3; /* Takes 70% of the space */
+            padding: 30px 35px;
+            background-color: var(--card-bg);
+        }
+
+        .header-main {
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--light-bg);
+            margin-bottom: 20px;
+        }
+
+        .header-main h1 {
+            color: var(--secondary-color);
+            font-size: 2.5em;
+            margin: 0 0 5px 0;
+        }
+
+        .header-main p {
+            color: var(--primary-color);
+            font-size: 1.1em;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            background-color: var(--section-title-bg);
+            color: var(--secondary-color);
+            padding: 8px 15px;
+            margin: 0 0 15px 0;
+            font-size: 1.4em;
+            border-radius: 4px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .item-header h3 {
+            margin: 0;
+            font-size: 1.1em;
+            color: var(--primary-color);
+        }
+
+        .item-header .duration {
+            font-style: italic;
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .details-list {
+            padding-left: 20px;
+        }
+        
+        .details-list li {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+        
+        .institution-name, .project-role {
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                margin: 20px auto;
+            }
+            .sidebar {
+                max-width: 100%;
+                padding: 20px;
+            }
+            .main-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- ======================= LEFT SIDEBAR (Contact & Skills) ======================= -->
+        <div class="sidebar">
+            
+            <header class="header-sidebar">
+                <h1>AJAY</h1>
+                <p style="color: #c0deed; font-weight: 400; font-size: 1em;">Front End Developer</p>
+            </header>
+
+            <section class="section-contact">
+                <h2>CONTACT</h2>
+                <ul class="contact-list">
+                    <li><span style="font-size: 1.2em; margin-right: 5px;">📧</span> **Email:** <a href="mailto:kamble358ak@gmail.com">kamble358ak@gmail.com</a></li>
+                    <li><span style="font-size: 1.2em; margin-right: 5px;">📞</span> **Phone:** +91 9740822358</li>
+                    <li><span style="font-size: 1.2em; margin-right: 5px;">📍</span> **Location:** Bangalore, Karnataka, India</li>
+                    <li><span style="font-size: 1.2em; margin-right: 5px;">💻</span> **GitHub:** <a href="https://kamble358ak-sketch.github.io/WebAssignment/" target="_blank">View Projects</a></li>
+                </ul>
+            </section>
+
+            <section class="section-skills">
+                <h2>TECHNICAL SKILLS</h2>
+                <!-- Organized by type for clarity -->
+                <div style="margin-bottom: 15px;">
+                    <h3 style="font-size: 1em; margin: 10px 0 5px 0; color: #c0deed;">Core Web</h3>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">UI/UX Development</span>
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <h3 style="font-size: 1em; margin: 10px 0 5px 0; color: #c0deed;">Languages</h3>
+                    <span class="skill-tag">Python (Basic)</span>
+                    <span class="skill-tag">SQL (Basic Idea)</span>
+                </div>
+                
+                <div style="margin-bottom: 15px;">
+                    <h3 style="font-size: 1em; margin: 10px 0 5px 0; color: #c0deed;">Design & Tools</h3>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Git Version Control</span>
+                    <span class="skill-tag">Wireframing/Prototyping</span>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ======================= RIGHT MAIN CONTENT ======================= -->
+        <div class="main-content">
+            
+            <section class="section summary">
+                <h2>PROFESSIONAL SUMMARY</h2>
+                <p>Highly motivated and results-driven student pursuing a B.E. in Computer Science, specializing in the development of engaging and user-centric web interfaces. Proficient in **HTML** and dedicated to **UI/UX principles**, aiming to build aesthetically pleasing and functionally robust front-end solutions. Seeking to leverage foundational skills in a challenging developer role.</p>
+            </section>
+
+            <section class="section education">
+                <h2>EDUCATION</h2>
+                <div class="item-header">
+                    <h3>Bachelor of Engineering (B.E.) in Computer Science and Engineering</h3>
+                    <span class="duration">Expected Graduation: 2027</span>
+                </div>
+                <span class="institution-name">Don Bosco Institute of Technology (Affiliated to VTU)</span>
+                <p style="margin-top: 5px; font-size: 0.95em;">
+                    <strong>Academic Performance:</strong> 8.6 CGPA (Up to Current Semester)
+                </p>
+                <ul class="details-list">
+                    <li>Relevant coursework included Web Technologies, Data Structures, and Software Engineering.</li>
+                </ul>
+            </section>
+
+            <!-- Created a Project Section to showcase Front End/UIUX skills -->
+            <section class="section projects">
+                <h2>KEY PROJECTS & EXPERIENCE (UI/UX Focus)</h2>
+                
+                <div style="margin-bottom: 20px;">
+                    <div class="item-header">
+                        <h3>Interactive User Registration Platform</h3>
+                        <span class="duration">Jan 2024 - Present</span>
+                    </div>
+                    <span class="project-role">Front End & UI/UX Development</span>
+                    <ul class="details-list">
+                        <li>Designed and implemented a responsive, multi-step registration form using **HTML5** and custom CSS to optimize the user input flow.</li>
+                        <li>Focused on **UI/UX best practices** to ensure clear form validation, accessible design elements, and an intuitive user experience on both desktop and mobile.</li>
+                        <li>Integrated client-side input validation, significantly reducing form submission errors and improving data integrity.</li>
+                        <li><a href="https://kamble358ak-sketch.github.io/WebAssignment/" target="_blank" style="color: var(--primary-color);">View Project on GitHub</a></li>
+                    </ul>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <div class="item-header">
+                        <h3>Design Prototyping and Wireframing</h3>
+                        <span class="duration">Academic Exercise</span>
+                    </div>
+                    <span class="project-role">UI/UX Developer</span>
+                    <ul class="details-list">
+                        <li>Developed low-fidelity wireframes and high-fidelity mockups for a hypothetical campus resource application, focusing on navigation and information architecture.</li>
+                        <li>Applied fundamental design principles (contrast, hierarchy, and alignment) to create clear, modern interface prototypes.</li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+        
+    </div>
+
+</body>
+</html>
